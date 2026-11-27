@@ -1,5 +1,7 @@
 # BioSeq Analyzer
 
+**Live Application:** [Launch BioSeq Analyzer](https://bioseq-analyzer-ljv.streamlit.app/)
+
 An interactive bioinformatics web application for analyzing DNA, RNA and protein sequences. Built with Python, Streamlit and Biopython, it combines sequence processing, public database retrieval and interactive visualization in a single interface.
 
 ## Features
