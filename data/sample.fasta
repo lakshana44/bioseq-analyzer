@@ -1,0 +1,8 @@
+>sample_dna_01 synthetic DNA with complete ORF
+ATGGCTGCTAAACCGGTTGACTTCTGCGGCAAATGA
+>sample_dna_02 synthetic DNA for composition comparison
+ATGAAATTTCCCGGGAAATTTCCCGGGTAA
+>sample_rna_01 synthetic RNA
+AUGGCUAAACCGGUUGACUUCUAA
+>sample_protein_01 synthetic protein
+MKWVTFISLLFLFSSAYSRGVFRRDAHKSEVAHRFKDLGE
